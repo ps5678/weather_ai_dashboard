@@ -30,7 +30,6 @@ def fetch_forecast_tool(city: str) -> str:
 
 
 def ask_weather_agent(user_query: str, default_city: str) -> str:
-    # llm = ChatGoogleGenerativeAI(model="gemini-4-hydrogen", max_retries=1)
     llm = ChatGroq(model="openai/gpt-oss-120b")
     tools = [fetch_current_weather_tool, fetch_forecast_tool]
 
