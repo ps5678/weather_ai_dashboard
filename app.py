@@ -1,5 +1,3 @@
-#**************************************** frontend ***********************************
- 
 import streamlit as st
 import pandas as pd
 from weather_service import get_current_weather, get_5day_forecast
