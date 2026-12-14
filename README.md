@@ -19,3 +19,62 @@ WEATHER_AI_DASHBOARD/
 ├── requirements.txt     # Python dependencies
 ├── .env                 # Environment variables (API keys)
 └── .gitignore           # Ignored files and folders
+```
+
+## 🛠️ Prerequisites
+
+* Python 3.9 or higher
+* An [OpenWeather API Key](https://openweathermap.org)
+* A [Groq API Key](https://groq.com) (or Google Gemini API Key if switching models in `agent.py`)
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository (or navigate to your project folder):**
+   ```bash
+   cd WEATHER_AI_DASHBOARD
+   ```
+
+2. **Create and activate a virtual environment:**
+   * **Command Prompt (Windows):**
+     ```cmd
+     python -m venv venv
+     venv\Scripts\activate.bat
+     ```
+   * **PowerShell (Windows):**
+     ```powershell
+     python -m venv venv
+     .\venv\Scripts\Activate.ps1
+     ```
+   * **macOS / Linux:**
+     ```bash
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your API keys:
+   ```env
+   OPENWEATHER_API_KEY=your_openweather_api_key_here
+   GROQ_API_KEY=your_groq_api_key_here
+   ```
+
+## 💻 Running the App
+
+Start the Streamlit server from your activated virtual environment:
+
+```bash
+streamlit run app.py
+```
+
+The app will open automatically in your default web browser at `http://localhost:8501`.
+
+## 💬 Example AI Agent Prompts
+
+* *"Can I go trekking tomorrow in Dehradun?"*
+* *"What should I wear today?"*
+* *"Is it going to rain over the next few days?"*
