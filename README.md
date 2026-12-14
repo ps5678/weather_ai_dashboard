@@ -31,6 +31,7 @@ WEATHER_AI_DASHBOARD/
 
 1. **Clone the repository (or navigate to your project folder):**
    ```bash
+   git clone https://github.com/ps5678/weather_ai_dashboard.git
    cd WEATHER_AI_DASHBOARD
    ```
 
